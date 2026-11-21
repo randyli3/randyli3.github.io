@@ -36,19 +36,19 @@ Mechanical engineering at UW-Madison, passionate about all things robotics, auto
 </div>
 </div>
 <div class="proj">
-<a href="pendulum.html" class="proj-thumb"><img src="images/cad/pendulum_cart.png" alt="Inverted Pendulum Cart CAD" style="width: 100%; height: 100%; display: block;" /></a>
-<div>
-<h3 id="inverted-pendulum-cart">Inverted Pendulum Cart</h3>
-<p>Balancing of a lightweight carbon fiber pendulum on an mgn rail cart driven by a brushless motor</p>
-<a href="pendulum.html" style="display: inline-block; padding: 8px 16px; border: 1px solid #ccc; border-radius: 6px; text-decoration: none;">View project &rarr;</a>
-</div>
-</div>
-<div class="proj">
 <a href="racing.html" class="proj-thumb"><img src="images/cad/racing.png" alt="Badger Solar Racing CAD" style="width: 100%; height: 100%; display: block;" /></a>
 <div>
 <h3 id="badger-solar-racing">Badger Solar Racing</h3>
 <p>Brakes engineer, working on a parking brake redesign, optimization of brake system and various other parts</p>
 <a href="racing.html" style="display: inline-block; padding: 8px 16px; border: 1px solid #ccc; border-radius: 6px; text-decoration: none;">View project &rarr;</a>
+</div>
+</div>
+<div class="proj">
+<a href="pendulum.html" class="proj-thumb"><img src="images/cad/pendulum_cart.png" alt="Inverted Pendulum Cart CAD" style="width: 100%; height: 100%; display: block;" /></a>
+<div>
+<h3 id="inverted-pendulum-cart">Inverted Pendulum Cart</h3>
+<p>Balancing of a lightweight carbon fiber pendulum on an mgn rail cart driven by a brushless motor</p>
+<a href="pendulum.html" style="display: inline-block; padding: 8px 16px; border: 1px solid #ccc; border-radius: 6px; text-decoration: none;">View project &rarr;</a>
 </div>
 </div>
 <div class="proj">

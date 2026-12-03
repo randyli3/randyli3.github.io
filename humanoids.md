@@ -5,9 +5,9 @@
 <p style="margin: 0; padding: 6px 10px;">Full CAD assembly</p>
 <img src="images/humanoids_cad.webp" alt="Full CAD assembly of the humanoid legs" style="width: 100%; height: auto; display: block;" />
 </div>
-<div class="card" style="flex: 0.63 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
-<p style="margin: 0; padding: 6px 10px;">Inverse kinematic parallel ankle solver</p>
-<img src="images/humanoids_ik_solver.png" alt="Inverse kinematic parallel ankle solver" style="width: 100%; height: auto; display: block;" />
+<div class="card" style="flex: 0.75 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
+<p style="margin: 0; padding: 6px 10px;">Full shin</p>
+<img src="images/humanoids_shin.jpg" alt="Machined humanoid shin and ankle assembly" style="width: 100%; height: auto; display: block;" />
 </div>
 </div>
 
@@ -19,5 +19,20 @@
 <hr>
 
 <h2 id="design-process">Design Process</h2>
+
+<div class="stack-mobile" style="display: flex; gap: 8px; margin-bottom: 8px;">
+<div class="card" style="flex: 0.63 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
+<p style="margin: 0; padding: 6px 10px;">Inverse kinematic parallel ankle solver</p>
+<img src="images/humanoids_ik_solver.png" alt="Inverse kinematic parallel ankle solver" style="width: 100%; height: auto; display: block;" />
+</div>
+<div class="card" style="flex: 0.75 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
+<p style="margin: 0; padding: 6px 10px;">Complex part designed for CNC mill manufacturing, 5 operations</p>
+<img src="images/humanoids_cnc_part.jpg" alt="Machined ankle part designed for CNC milling" style="width: 100%; height: auto; display: block;" />
+</div>
+<div class="card" style="flex: 0.75 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
+<p style="margin: 0; padding: 6px 10px;">Bearing stack tolerance stack-up, needle thrust bearings and bushings</p>
+<img src="images/humanoids_bearing_stack.jpg" alt="Ankle joint bearing stack with needle thrust bearings and bushings" style="width: 100%; height: auto; display: block;" />
+</div>
+</div>
 
 <a href="/" class="back-home" style="display: inline-block; padding: 8px 16px; border: 1px solid #ccc; border-radius: 6px; text-decoration: none;">&larr; Back to main page</a>

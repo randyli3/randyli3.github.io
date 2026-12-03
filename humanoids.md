@@ -26,7 +26,7 @@
 <img src="images/humanoids_ik_solver.png" alt="Inverse kinematic parallel ankle solver" style="width: 100%; height: auto; display: block;" />
 </div>
 <div class="card" style="flex: 0.75 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
-<p style="margin: 0; padding: 6px 10px;">Complex part designed for CNC mill manufacturing, 5 operations</p>
+<p style="margin: 0; padding: 6px 10px;">Complex part designed for CNC mill manufacturing</p>
 <img src="images/humanoids_cnc_part.jpg" alt="Machined ankle part designed for CNC milling" style="width: 100%; height: auto; display: block;" />
 </div>
 <div class="card" style="flex: 0.75 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">

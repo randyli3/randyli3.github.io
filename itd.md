@@ -11,6 +11,6 @@
 
 <hr>
 
-<h2 id="design-process">Design Process</h2>
+<h2 id="design-process-highlights">Design Process Highlights</h2>
 
 <a href="/" class="back-home" style="display: inline-block; padding: 8px 16px; border: 1px solid #ccc; border-radius: 6px; text-decoration: none;">&larr; Back to main page</a>

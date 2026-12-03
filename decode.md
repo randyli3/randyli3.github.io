@@ -37,7 +37,7 @@
 
 <hr>
 
-<h2 id="design-process">Design Process</h2>
+<h2 id="design-process-highlights">Design Process Highlights</h2>
 
 <div class="stack-mobile" style="display: flex; gap: 8px; margin-bottom: 8px;">
 <div class="card" style="flex: 0.7727 1 0; min-width: 0;">

@@ -7,25 +7,14 @@
 <p style="margin: 0; padding: 6px 10px; font-style: italic;">Printer in action</p>
 </div>
 
-CAD
-
-<div style="display: flex; gap: 8px; margin-bottom: 8px;">
+<div class="stack-mobile" style="display: flex; gap: 8px; margin-bottom: 8px;">
 <div class="card" style="flex: 1.414 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
-<img src="https://github.com/user-attachments/assets/e04738b6-6d48-4d43-bc8f-70f46c1928ec" alt="Detailed Assem (1)" style="width: 100%; height: auto; display: block;" />
+<p style="margin: 0; padding: 6px 10px;">CAD</p>
+<img src="https://github.com/user-attachments/assets/e04738b6-6d48-4d43-bc8f-70f46c1928ec" alt="3D printer CAD assembly" style="width: 100%; height: auto; display: block;" />
 </div>
-<div class="card" style="flex: 1.414 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
-<img src="https://github.com/user-attachments/assets/cc6772d6-445f-4de2-9ca8-58263659df50" alt="Detailed Assem (1)" style="width: 100%; height: auto; display: block;" />
-</div>
-</div>
-
-Real Life Images
-
-<div style="display: flex; gap: 8px; margin-bottom: 8px;">
 <div class="card" style="flex: 1.3333 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
+<p style="margin: 0; padding: 6px 10px;">Real life</p>
 <img src="images/3dprinter_photo1.webp" alt="Assembled 3D printer, front view" style="width: 100%; height: auto; display: block;" />
-</div>
-<div class="card" style="flex: 1.3333 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end;">
-<img src="images/3dprinter_photo2.webp" alt="Assembled 3D printer, side view" style="width: 100%; height: auto; display: block;" />
 </div>
 </div>
 

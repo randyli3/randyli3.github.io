@@ -1,0 +1,11 @@
+# Theme and plugins match GitHub Pages' defaults, which the site already used
+theme: jekyll-theme-primer
+url: https://randyli3.github.io
+
+# Link-preview (OpenGraph) info used by jekyll-seo-tag
+description: Mechanical engineering student at UW-Madison. Robotics, automotive and automation projects.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/og-card.jpg
